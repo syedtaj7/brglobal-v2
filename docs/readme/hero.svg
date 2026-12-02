@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="BR Global v2: Animated rebuild of the BR Global Google Ads agency site">
+  <title>BR Global v2: Animated rebuild of the BR Global Google Ads agency site</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#3b82f6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0;0.6 0;-0.6 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="type"><rect x="0" y="0" width="0" height="360"><animate attributeName="width" from="0" to="1200" dur="1.6s" begin=".5s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .chip { opacity: 0; animation: up .6s ease-out forwards; }
+    .cell { opacity: 0; animation: blink 4.5s ease-in-out infinite; }
+    .glow { animation: glow 2.6s ease-in-out infinite; }
+    .tw { animation: tw 2.8s ease-in-out infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: .16; } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .chip { opacity: 1; } }
+  </style>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <circle cx="260" cy="90" r="150" fill="#22c55e"><animateTransform attributeName="transform" type="translate" values="0 0;120 60;0 0" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="280" r="170" fill="#3b82f6"><animateTransform attributeName="transform" type="translate" values="0 0;-140 -50;0 0" dur="16s" repeatCount="indefinite"/></circle>
+  </g>
+  <g><g stroke="#22c55e" stroke-opacity=".10" stroke-width="1"><line x1="0" y1="0" x2="0" y2="360"/><line x1="60" y1="0" x2="60" y2="360"/><line x1="120" y1="0" x2="120" y2="360"/><line x1="180" y1="0" x2="180" y2="360"/><line x1="240" y1="0" x2="240" y2="360"/><line x1="300" y1="0" x2="300" y2="360"/><line x1="360" y1="0" x2="360" y2="360"/><line x1="420" y1="0" x2="420" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/><line x1="540" y1="0" x2="540" y2="360"/><line x1="600" y1="0" x2="600" y2="360"/><line x1="660" y1="0" x2="660" y2="360"/><line x1="720" y1="0" x2="720" y2="360"/><line x1="780" y1="0" x2="780" y2="360"/><line x1="840" y1="0" x2="840" y2="360"/><line x1="900" y1="0" x2="900" y2="360"/><line x1="960" y1="0" x2="960" y2="360"/><line x1="1020" y1="0" x2="1020" y2="360"/><line x1="1080" y1="0" x2="1080" y2="360"/><line x1="1140" y1="0" x2="1140" y2="360"/><line x1="1200" y1="0" x2="1200" y2="360"/><line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/><line x1="0" y1="360" x2="1200" y2="360"/></g>
+  <rect class="cell" x="61" y="121" width="58" height="58" fill="#3b82f6" style="animation-delay:3.18s"/><rect class="cell" x="121" y="61" width="58" height="58" fill="#22c55e" style="animation-delay:3.36s"/><rect class="cell" x="1141" y="121" width="58" height="58" fill="#3b82f6" style="animation-delay:3.32s"/><rect class="cell" x="1141" y="301" width="58" height="58" fill="#22c55e" style="animation-delay:3.43s"/><rect class="cell" x="1" y="121" width="58" height="58" fill="#3b82f6" style="animation-delay:3.48s"/><rect class="cell" x="781" y="181" width="58" height="58" fill="#22c55e" style="animation-delay:0.02s"/><rect class="cell" x="421" y="301" width="58" height="58" fill="#3b82f6" style="animation-delay:1.68s"/><rect class="cell" x="181" y="241" width="58" height="58" fill="#22c55e" style="animation-delay:3.15s"/><rect class="cell" x="1081" y="1" width="58" height="58" fill="#3b82f6" style="animation-delay:1.5s"/><rect class="cell" x="1081" y="61" width="58" height="58" fill="#22c55e" style="animation-delay:0.33s"/>
+  <rect x="0" y="-40" width="1200" height="40" fill="url(#scan)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 440" dur="5s" repeatCount="indefinite"/>
+  </rect></g>
+  <text class="fade" x="600" y="92" text-anchor="middle" font-size="15" letter-spacing="5" fill="#22c55e" font-weight="600">AGENCY WEBSITE · FULL STACK</text>
+  <text class="fade" style="animation-delay:.15s" x="600" y="161" text-anchor="middle" font-size="66" font-weight="800" fill="url(#ttl)" letter-spacing="-1">BR Global v2</text>
+  <g clip-path="url(#type)"><text x="600" y="228" text-anchor="middle" font-size="25" fill="#c9d1d9">Animated rebuild of the BR Global Google Ads agency site</text></g>
+  <g class="chip" style="animation-delay:1.60s"><rect x="382" y="252" width="77" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#22c55e" stroke-opacity=".7"/><text x="420" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">React</text></g><g class="chip" style="animation-delay:1.75s"><rect x="470" y="252" width="94" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#3b82f6" stroke-opacity=".7"/><text x="518" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Express</text></g><g class="chip" style="animation-delay:1.90s"><rect x="576" y="252" width="102" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#22c55e" stroke-opacity=".7"/><text x="628" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Postgres</text></g><g class="chip" style="animation-delay:2.05s"><rect x="690" y="252" width="128" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#3b82f6" stroke-opacity=".7"/><text x="754" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Email leads</text></g>
+  <rect x="0" y="352" width="1200" height="8" fill="url(#bar)" opacity=".85"/>
+</svg>
